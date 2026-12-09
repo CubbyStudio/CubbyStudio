@@ -12,7 +12,7 @@ const iomic_labels = {
 	texture: ['smooth', 'hybrid', 'rough'],
 }
 
-// *** add new 1
+
 const iomic_products = {
 
 	// "iXx Cord 2.3": {
@@ -93,7 +93,7 @@ const iomic_products = {
 		recommendations: []
 	},
 	"Sticky 1.8":{
-		sizes: ['lm', 'c', 'ms'],
+		sizes: ['lm', 'c', 'ms', 'll'],
 		firmness: [0,0,1,0],
 		tackiness: [0,1,0],
 		texture: [1,0,0],
@@ -107,7 +107,7 @@ const iomic_products = {
 		],
 	},
 	"Sticky 1.8 SUPER LIGHT":{
-		sizes: ['lm', 'c', 'ms'],
+		sizes: ['lm', 'c', 'ms', 'll'],
 		firmness: [0,0,1,0],
 		tackiness: [0,1,0],
 		texture: [1,0,0],
@@ -118,7 +118,7 @@ const iomic_products = {
 		recommendations: []
 	},
 	"Sticky Evolution 1.8":{
-		sizes: ['lm', 'c', 'ms'],
+		sizes: ['lm', 'c', 'ms', 'll'],
 		firmness: [0,0,1,0],
 		tackiness: [0,1,0],
 		texture: [0,1,0],
@@ -132,7 +132,7 @@ const iomic_products = {
 		]
 	},
 	"Moebius Black 1.8":{
-		sizes: ['lm', 'c', 'ms'],
+		sizes: ['lm', 'c', 'ms', 'll'],
 		firmness: [0,1,0,0],
 		tackiness: [0,1,0],
 		texture: [0,1,0],
@@ -146,7 +146,7 @@ const iomic_products = {
 		]
 	},
 	"Sticky Camo 1.8":{
-		sizes: ['lm', 'c', 'ms'],
+		sizes: ['lm', 'c', 'ms', 'll'],
 		firmness: [0,0,1,0],
 		tackiness: [0,1,0],
 		texture: [1,0,0],
@@ -269,17 +269,17 @@ const iomic_products = {
 			'Sticky Evolution 2.3'
 		]
 	},
-	"X-Evolution 2.6":{
-		sizes: ['mm', 'mml'],
-		firmness: [0,0,1,1],
-		tackiness: [0,0,1],
-		texture: [0,1,0],
-		// square_image: 'https://images.squarespace-cdn.com/content/v1/56b3dc95859fd06e4103c4ae/1646370665473-4CPCBQ1OBJJYAXN33KU4/X+Evolution+2.6_feature_bleed.png?format=750w',
-		image: 'https://cdn.shopify.com/s/files/1/0679/8095/1612/files/X-Evolution_2-6?v=1751077595',
-		url: 'https://1ce4w0-6k.myshopify.com/collections/full-swing-1/products/x-evolution-2-6',
-		// square_url: 'https://www.iomicusa.com/fullswing/x-evolution26',
-		recommendations: []
-	},
+	// "X-Evolution 2.6":{
+	// 	sizes: ['mm', 'mml'],
+	// 	firmness: [0,0,1,1],
+	// 	tackiness: [0,0,1],
+	// 	texture: [0,1,0],
+	// 	// square_image: 'https://images.squarespace-cdn.com/content/v1/56b3dc95859fd06e4103c4ae/1646370665473-4CPCBQ1OBJJYAXN33KU4/X+Evolution+2.6_feature_bleed.png?format=750w',
+	// 	image: 'https://cdn.shopify.com/s/files/1/0679/8095/1612/files/X-Evolution_2-6?v=1751077595',
+	// 	url: 'https://1ce4w0-6k.myshopify.com/collections/full-swing-1/products/x-evolution-2-6',
+	// 	// square_url: 'https://www.iomicusa.com/fullswing/x-evolution26',
+	// 	recommendations: []
+	// },
 	"MID Evolution":{
 		sizes: ['ml', 'mxl'],
 		firmness: [0,0,0,1],
@@ -321,7 +321,10 @@ const iomic_products = {
 }
 
 
-// *** add new 2
+
+
+
+// `Iomic's Sticky series now offers its tour proven performance to Ladies and Juniors.`
 const iomic_descriptions = {
 
 	"iX Touch 2.0": `By softening the hardness by -15 (about 30%) from the normal hardness, adhesion is improved and further gripping power is achieved.
@@ -394,9 +397,9 @@ This is the most "cord" feeling grip we have ever created!`,
 	"X-GRIP 2.3": `The X-Grip is Iomic's original grip. This standard size grip has a unique pattern of crosses and diamonds which will help you grip the club with the perfect amount of pressure.`,
 
 
-	"X-Evolution 2.6": `The X-Evolution is the next generation of the X-Grip featuring a slightly firmer and textured pattern. 
+// 	"X-Evolution 2.6": `The X-Evolution is the next generation of the X-Grip featuring a slightly firmer and textured pattern. 
 
-The deeper X pattern provides remarkable traction similar to that of a cord grip, while still feeling tacky. `,
+// The deeper X pattern provides remarkable traction similar to that of a cord grip, while still feeling tacky. `,
 
 
 	"MID Evolution": `The MID Evolution is our Midsize grip in the MID SIZE series. 
@@ -437,14 +440,15 @@ Just between our Sticky 2.3 (Standard Size) and Sticky MID (Midsize) with our LT
 
 
 
-// ( these are interface image assets, not product photos )
-// const old_square_assets = {
+
+// const iomic_assets = {
 // 	hand: 'https://static1.squarespace.com/static/56b3dc95859fd06e4103c4ae/t/622e963bf99a183d7cdf2853/1647220283444/hand.jpg',
 // 	startover: 'https://static1.squarespace.com/static/56b3dc95859fd06e4103c4ae/t/622e92b3b5e9bb484a46d127/1647219379718/startover.png',
 // 	buy_now: 'https://static1.squarespace.com/static/56b3dc95859fd06e4103c4ae/t/622e92c4c2eed331b3a56ff3/1647219396625/buynow.png',
 // 	firm_1: 'https://static1.squarespace.com/static/56b3dc95859fd06e4103c4ae/t/622e965aa9355e77af711a67/1647220314926/hand_extrasoft.png',
 // 	firm_2: 'https://static1.squarespace.com/static/56b3dc95859fd06e4103c4ae/t/622e9665144cda6e4197c285/1647220325394/hand_soft.png',
 // 	firm_3: 'https://static1.squarespace.com/static/56b3dc95859fd06e4103c4ae/t/622e966215b8c2139f1c1e78/1647220322491/hand_medium.png',
+// 	// firm_4: 'https://static1.squarespace.com/static/56b3dc95859fd06e4103c4ae/t/622e965e5b8af274450e435f/1647220318945/hand_firm.png',
 // 	firm_4: 'https://static1.squarespace.com/static/56b3dc95859fd06e4103c4ae/t/622ea4f20696395c7ca44c2f/1647224050634/hand_firm.png',
 // 	tack_1: 'https://static1.squarespace.com/static/56b3dc95859fd06e4103c4ae/t/622e968edef6e30c7a8a8f90/1647220366962/tack_most.png',
 // 	tack_2: 'https://static1.squarespace.com/static/56b3dc95859fd06e4103c4ae/t/622e96885b8af274450e460f/1647220360758/tack_in-between.png',
@@ -453,6 +457,7 @@ Just between our Sticky 2.3 (Standard Size) and Sticky MID (Midsize) with our LT
 // 	surface_2: 'https://static1.squarespace.com/static/56b3dc95859fd06e4103c4ae/t/622e9677b5e9bb484a473764/1647220343947/grip_hybrid.png',
 // 	surface_3: 'https://static1.squarespace.com/static/56b3dc95859fd06e4103c4ae/t/622e967b15e88f37a27bf39d/1647220347125/grip_rough.png',
 // }
+
 
 const iomic_assets = {
 	hand: 'https://cdn.shopify.com/s/files/1/0679/8095/1612/files/hand?v=1751458072',
@@ -472,11 +477,12 @@ const iomic_assets = {
 
 
 
-// *** add new ( for reference )
+
 const iomic_sizes = {
 	j: 'jnr',
 	ls: 'ladies S',
 	lm: 'ladies M',
+	ll: 'ladies L',
 	c: 'cadet',
 	ms: 'mens S',
 	mm: 'mens M',
@@ -489,7 +495,7 @@ const iomic_sizes = {
 const iomic_get_class = size => {
 	const sizes = {
 		jnr: ['j', 'ls'],
-		undersize: ['lm', 'c', 'ms'],
+		undersize: ['ll', 'lm', 'c', 'ms'],
 		standard: ['mm', 'mml'],
 		midsize: ['ml', 'mxl'],
 		jumbo: ['mxxl'],
@@ -507,7 +513,7 @@ const iomic_get_class = size => {
 
 
 
-// *** add new 3 - potentially add filters here
+
 const iomic_is_allowed = iomic => {
 	/* 
 		test if size class + current settings are enabled routes 
@@ -662,6 +668,11 @@ const iomic_test_all = () => {
 
 
 
+
+
+
+
+
 let grip_link
 
 let appending_style = false
@@ -695,7 +706,8 @@ document.addEventListener('DOMContentLoaded', async() => {
 
 const init_app = () => {
 
-	console.log('init iomic grip selector')
+
+
 
 	// ----------------- init
 	// locale
@@ -718,6 +730,17 @@ const init_app = () => {
 
 
 	// append stylesheet
+	// const link = document.createElement('link')
+	// link.rel = 'stylesheet'
+	// if( locale === 'production'){
+	// 	// link.href = 'https://resource.oko.nyc/_projects/iomic/css/iomic.css?v=7'
+	// 	link.href = 'https://cdn.jsdelivr.net/gh/CubbyStudio/CubbyStudio/css/iomic.css?v=21'
+	// }else{
+	// 	link.href = '../css/iomic.css'
+	// }
+	// document.head.appendChild( link )
+
+		// append stylesheet
 	grip_link = document.createElement('link')
 	grip_link.id = 'iomic-grip-styles'
 	grip_link.rel = 'stylesheet'
@@ -730,15 +753,15 @@ const init_app = () => {
 	 document.head.appendChild( grip_link ) // moved this in-house squarespace website
 
 	// tweak squarespace css
-	// for( const h2 of document.querySelectorAll('.Main-content h2')){
-	// 	if( h2.innerText.match(/grip/i)){ // main header "grip selector"
-	// 		h2.style['font-family'] = 'Exo'
-	// 		h2.style['font-weight'] = 'bold'
-	// 	}
-	// 	if( window.innerWidth < 768 ){
-	// 		h2.style['font-size'] = '38px'
-	// 	}
-	// }
+	for( const h2 of document.querySelectorAll('.Main-content h2')){
+		if( h2.innerText.match(/grip/i)){ // main header "grip selector"
+			h2.style['font-family'] = 'Exo'
+			h2.style['font-weight'] = 'bold'
+		}
+		if( window.innerWidth < 768 ){
+			h2.style['font-size'] = '38px'
+		}
+	}
 
 	const IMAGE = type => {
 		if( iomic_assets[ type ] ){
@@ -1247,8 +1270,12 @@ const init_app = () => {
 			// const logging = true
 			const logging = false
 
+			// console.log('anytin wrong wit state wot', GIVEN_STATE )
+
 			// i think - this func normally runs AFTER an option is selected, but BEFORE the step changes
-			
+			// 
+			// const step_test = set_back_state ? this.state.active_step - 1 : this.state.active_step
+
 			const printlog = {
 				size: {},
 				firmness: {},
@@ -1270,9 +1297,9 @@ const init_app = () => {
 			if( GIVEN_STATE.size === 'j' || GIVEN_STATE.size === 'ls' ){
 				early_return = "Sticky 1.0"
 			}
-			// if( GIVEN_STATE.size === 'mxxl' ){
-			// 	early_return = 'Sticky JUMBO'
-			// }
+			if( GIVEN_STATE.size === 'mxxl' ){
+				early_return = 'Sticky JUMBO'
+			}
 			if( early_return ){
 
 				clone[ early_return ].tally = 10
@@ -1492,21 +1519,21 @@ const init_app = () => {
 			let custom
 			if( product.name.match(/sticky jumbo/i)){
 				recommendations.length = 0
-				custom = ['MID Evolution', 'Sticky MID', 'X-Evolution 2.6', 'Sticky 2.3']
+				custom = ['MID Evolution', 'Sticky MID', 'Sticky 2.3'] // 'X-Evolution 2.6'
 				for( const name of custom ){
 					recommendations.push( iomic_products[ name ] )
 				}
 
 			}else if( product.name.match(/Sticky MID/i) ){
 				recommendations.length = 0
-				custom = ['MID Evolution', 'Sticky MID', 'X-Evolution 2.6', 'Sticky 2.3']
+				custom = ['MID Evolution', 'Sticky MID', 'Sticky 2.3'] // 'X-Evolution 2.6',
 				for( const name of custom ){
 					recommendations.push( iomic_products[ name ] )
 				}
 
 			}else if( product.name === 'MID Evolution'){
 				recommendations.length = 0
-				custom = ['Sticky MID', 'X-Evolution 2.3', 'X-Evolution 2.6', 'Sticky JUMBO']
+				custom = ['Sticky MID', 'X-Evolution 2.3', 'Sticky JUMBO'] // 'X-Evolution 2.6',
 				for( const name of custom ){
 					recommendations.push( iomic_products[ name ] )
 				}
@@ -1679,7 +1706,7 @@ const init_app = () => {
 					dropdown.addEventListener('change', () => {
 						if( !dropdown.value ) return
 						this.set_state('size', dropdown.value )
-						if( this.state.size === 'j' || this.state.size === 'ls' ){ // this.state.size === 'mxxl'
+						if( this.state.size === 'j' || this.state.size === 'ls' || this.state.size === 'mxxl' ){
 							this.show_result()
 							return
 						}
@@ -1688,7 +1715,7 @@ const init_app = () => {
 					dropdown.addEventListener('mouseup', () => {
 						if( !dropdown.value ) return
 						this.set_state('size', dropdown.value )
-						if( this.state.size === 'j' || this.state.size === 'ls' ){ // this.state.size === 'mxxl'
+						if( this.state.size === 'j' || this.state.size === 'ls' || this.state.size === 'mxxl' ){
 							this.show_result()
 							return
 						}
@@ -1895,18 +1922,14 @@ const init_app = () => {
 	if( locale === 'local' ){
 		document.body.appendChild( IOMIC.ele )
 	}else if( locale === 'production'){
-		// const main = document.querySelector('#page .content-wrapper') // old squarespace container
+		// const main = document.querySelector('.Main-content')
 		const main = document.querySelector('#MainContent') // shopify container
-
-		// squarespace stuff:
-		// const default_grid = main.querySelector('.content')
-		// default_grid.remove()
+		
 		if( !main ){
 			localog('failed to find main')
 			return
 		}
-		main.append( IOMIC.ele )
-		// main.appendChild( IOMIC.ele )
+		main.appendChild( IOMIC.ele )
 	}
 
 	IOMIC.show_step('size')

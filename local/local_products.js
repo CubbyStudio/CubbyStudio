@@ -97,7 +97,7 @@ const iomic_products = {
 		recommendations: []
 	},
 	"Sticky 1.8":{
-		sizes: ['lm', 'c', 'ms'],
+		sizes: ['lm', 'c', 'ms', 'll'],
 		firmness: [0,0,1,0],
 		tackiness: [0,1,0],
 		texture: [1,0,0],
@@ -111,7 +111,7 @@ const iomic_products = {
 		],
 	},
 	"Sticky 1.8 SUPER LIGHT":{
-		sizes: ['lm', 'c', 'ms'],
+		sizes: ['lm', 'c', 'ms', 'll'],
 		firmness: [0,0,1,0],
 		tackiness: [0,1,0],
 		texture: [1,0,0],
@@ -122,7 +122,7 @@ const iomic_products = {
 		recommendations: []
 	},
 	"Sticky Evolution 1.8":{
-		sizes: ['lm', 'c', 'ms'],
+		sizes: ['lm', 'c', 'ms', 'll'],
 		firmness: [0,0,1,0],
 		tackiness: [0,1,0],
 		texture: [0,1,0],
@@ -136,7 +136,7 @@ const iomic_products = {
 		]
 	},
 	"Moebius Black 1.8":{
-		sizes: ['lm', 'c', 'ms'],
+		sizes: ['lm', 'c', 'ms', 'll'],
 		firmness: [0,1,0,0],
 		tackiness: [0,1,0],
 		texture: [0,1,0],
@@ -150,7 +150,7 @@ const iomic_products = {
 		]
 	},
 	"Sticky Camo 1.8":{
-		sizes: ['lm', 'c', 'ms'],
+		sizes: ['lm', 'c', 'ms', 'll'],
 		firmness: [0,0,1,0],
 		tackiness: [0,1,0],
 		texture: [1,0,0],
@@ -273,17 +273,17 @@ const iomic_products = {
 			'Sticky Evolution 2.3'
 		]
 	},
-	"X-Evolution 2.6":{
-		sizes: ['mm', 'mml'],
-		firmness: [0,0,1,1],
-		tackiness: [0,0,1],
-		texture: [0,1,0],
-		// square_image: 'https://images.squarespace-cdn.com/content/v1/56b3dc95859fd06e4103c4ae/1646370665473-4CPCBQ1OBJJYAXN33KU4/X+Evolution+2.6_feature_bleed.png?format=750w',
-		image: 'https://cdn.shopify.com/s/files/1/0679/8095/1612/files/X-Evolution_2-6?v=1751077595',
-		url: 'https://1ce4w0-6k.myshopify.com/collections/full-swing-1/products/x-evolution-2-6',
-		// square_url: 'https://www.iomicusa.com/fullswing/x-evolution26',
-		recommendations: []
-	},
+	// "X-Evolution 2.6":{
+	// 	sizes: ['mm', 'mml'],
+	// 	firmness: [0,0,1,1],
+	// 	tackiness: [0,0,1],
+	// 	texture: [0,1,0],
+	// 	// square_image: 'https://images.squarespace-cdn.com/content/v1/56b3dc95859fd06e4103c4ae/1646370665473-4CPCBQ1OBJJYAXN33KU4/X+Evolution+2.6_feature_bleed.png?format=750w',
+	// 	image: 'https://cdn.shopify.com/s/files/1/0679/8095/1612/files/X-Evolution_2-6?v=1751077595',
+	// 	url: 'https://1ce4w0-6k.myshopify.com/collections/full-swing-1/products/x-evolution-2-6',
+	// 	// square_url: 'https://www.iomicusa.com/fullswing/x-evolution26',
+	// 	recommendations: []
+	// },
 	"MID Evolution":{
 		sizes: ['ml', 'mxl'],
 		firmness: [0,0,0,1],
@@ -401,9 +401,9 @@ This is the most "cord" feeling grip we have ever created!`,
 	"X-GRIP 2.3": `The X-Grip is Iomic's original grip. This standard size grip has a unique pattern of crosses and diamonds which will help you grip the club with the perfect amount of pressure.`,
 
 
-	"X-Evolution 2.6": `The X-Evolution is the next generation of the X-Grip featuring a slightly firmer and textured pattern. 
+// 	"X-Evolution 2.6": `The X-Evolution is the next generation of the X-Grip featuring a slightly firmer and textured pattern. 
 
-The deeper X pattern provides remarkable traction similar to that of a cord grip, while still feeling tacky. `,
+// The deeper X pattern provides remarkable traction similar to that of a cord grip, while still feeling tacky. `,
 
 
 	"MID Evolution": `The MID Evolution is our Midsize grip in the MID SIZE series. 
@@ -486,6 +486,7 @@ const iomic_sizes = {
 	j: 'jnr',
 	ls: 'ladies S',
 	lm: 'ladies M',
+	ll: 'ladies L',
 	c: 'cadet',
 	ms: 'mens S',
 	mm: 'mens M',
@@ -498,7 +499,7 @@ const iomic_sizes = {
 const iomic_get_class = size => {
 	const sizes = {
 		jnr: ['j', 'ls'],
-		undersize: ['lm', 'c', 'ms'],
+		undersize: ['ll', 'lm', 'c', 'ms'],
 		standard: ['mm', 'mml'],
 		midsize: ['ml', 'mxl'],
 		jumbo: ['mxxl'],

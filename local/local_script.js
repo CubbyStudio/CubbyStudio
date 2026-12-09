@@ -800,21 +800,21 @@ class Quiz {
 		let custom
 		if( product.name.match(/sticky jumbo/i)){
 			recommendations.length = 0
-			custom = ['MID Evolution', 'Sticky MID', 'X-Evolution 2.6', 'Sticky 2.3']
+			custom = ['MID Evolution', 'Sticky MID', 'Sticky 2.3'] // 'X-Evolution 2.6'
 			for( const name of custom ){
 				recommendations.push( iomic_products[ name ] )
 			}
 
 		}else if( product.name.match(/Sticky MID/i) ){
 			recommendations.length = 0
-			custom = ['MID Evolution', 'Sticky MID', 'X-Evolution 2.6', 'Sticky 2.3']
+			custom = ['MID Evolution', 'Sticky MID', 'Sticky 2.3'] // 'X-Evolution 2.6',
 			for( const name of custom ){
 				recommendations.push( iomic_products[ name ] )
 			}
 
 		}else if( product.name === 'MID Evolution'){
 			recommendations.length = 0
-			custom = ['Sticky MID', 'X-Evolution 2.3', 'X-Evolution 2.6', 'Sticky JUMBO']
+			custom = ['Sticky MID', 'X-Evolution 2.3', 'Sticky JUMBO'] // 'X-Evolution 2.6',
 			for( const name of custom ){
 				recommendations.push( iomic_products[ name ] )
 			}
